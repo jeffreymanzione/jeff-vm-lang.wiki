@@ -1,6 +1,15 @@
 Here is an example source and output for Quicksort.
 
 ### sort.jl
+    def qsort(a) quicksort(a, 0, |a|-1)
+
+    def quicksort(a, lo, hi)
+    	if lo < hi {
+    		p = partition(a, lo, hi)
+    		quicksort(a, lo, p-1)
+    		quicksort(a, p+1, hi)
+    	}
+    
     def partition(a, lo, hi) {
     	{p, i} = (a[hi], lo)     ; set p and i
     	for j=lo, j < hi, j=j+1
@@ -10,17 +19,9 @@ Here is an example source and output for Quicksort.
     		}
     		
     	a[i] <-> a[hi]
-    	i
+    	i                        ; return i
     }
     
-    def quicksort(a, lo, hi)
-    	if lo < hi {
-    		p = partition(a, lo, hi)
-    		quicksort(a, lo, p-1)
-    		quicksort(a, p+1, hi)
-    	}
-    
-    def qsort(a) quicksort(a, 0, |a|-1)
     
 
 ### ex_sort.jl
