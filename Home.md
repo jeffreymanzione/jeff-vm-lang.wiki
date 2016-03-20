@@ -4,7 +4,7 @@
 The goal of this project is to create a toy VM that is able to execute compiled source code. Right now, that source code is, JL, a language that I have invented that is inspired by C and Python. In addition to the VM, the program also converts JL source to JM object source and JM to JB bytecode. This JB bytecode is what is executed by the VM.
 
 ## Example
-In order to better explain what this would look like, I have included a small example below. For something beyond hello.jl, see this other example.
+In order to better explain what this would look like, I have included a small example below. For something beyond hello.jl, see this [other example](https://github.com/jeffreymanzione/jeffvmlang/wiki/Quicksort-Example).
 
 ### hello.jl
     import 'lib_src/string.jl'
