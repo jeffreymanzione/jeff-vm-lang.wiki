@@ -1,4 +1,4 @@
-# A small example of typing and inheritance in JL.
+## A small example of typing and inheritance in JL
 
     class Animal {
         field name, age
