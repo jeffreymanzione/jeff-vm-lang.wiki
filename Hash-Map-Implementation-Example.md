@@ -1,3 +1,4 @@
+## Source
     class Map {
         field table, size
         def new(size) {
@@ -42,3 +43,8 @@
         println(map.get('fish'))
         println(map.get('a'))
     }
+
+## Output
+    2
+    [k,i,t,t,e,n]
+    2
