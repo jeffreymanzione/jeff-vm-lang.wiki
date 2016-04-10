@@ -17,14 +17,14 @@ In order to better explain what this would look like, I have included a small ex
     @main
             push    'Hello, world!'
             call    print_strln
-            push    1
+            push    0
             exit
 
 ### hello.jb
                                                  op    | type | operand
     03 00 00 00 | 06 00 00 00 | 23 00 00 00    ; pushm | mem  | addr of 'Hello, world!'
     0B 00 00 00 | 02 00 00 00 | 18 00 00 00    ; call  | int  | addr of print_strln
-    02 00 00 00 | 02 00 00 00 | 01 00 00 00    ; push  | int  | 1
+    02 00 00 00 | 02 00 00 00 | 00 00 00 00    ; push  | int  | 1
     01 00 00 00 | 02 00 00 00 | 00 00 00 00    ; exit  | int  |
     ---
     48 65 6C 6C | 6F 2C 20 77 | 6F 72 6C 64    ; 'Hello, world'
