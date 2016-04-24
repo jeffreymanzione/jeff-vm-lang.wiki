@@ -1,5 +1,4 @@
 ## Collect Example
-
     import lib.src.default.array
     import lib.src.default.print
 
@@ -23,6 +22,5 @@
     }
 
 ## Output
-
     Oldest candidate is Bernie.
     Youngest candidate is Marco.
