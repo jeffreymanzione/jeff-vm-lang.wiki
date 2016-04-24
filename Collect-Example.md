@@ -21,3 +21,8 @@
         print_strsln(['Oldest candidate is ', oldest.name, '.'])
         print_strsln(['Youngest candidate is ', youngest.name, '.'])
     }
+
+## Output
+
+    Oldest candidate is Bernie.
+    Youngest candidate is Marco.
