@@ -14,8 +14,8 @@
         candidates = [Person('Jeb', 63), Person('Hillary', 68), Person('Donald', 69), 
                       Person('Ted', 45), Person('Marco', 44), Person('Bernie', 74)]
                       
-        oldest   = collect(candidates, @(a,b){if a.age > b.age a else b})
-        youngest = collect(candidates, @(a,b){if a.age > b.age b else a})
+        oldest   = collect(candidates, @(a,b){if a.age > b.age then a else b})
+        youngest = collect(candidates, @(a,b){if a.age > b.age then b else a})
         
         print_strsln(['Oldest candidate is ', oldest.name, '.'])
         print_strsln(['Youngest candidate is ', youngest.name, '.'])
